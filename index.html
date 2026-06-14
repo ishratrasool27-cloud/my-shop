@@ -3,91 +3,116 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>My E-Commerce Store</title>
+<title>My Shop - Customized Ladies Fashion</title>
 
 <style>
 *{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Arial,sans-serif;
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
 }
 
 body{
-    background:#f4f4f4;
+background:#f8f8f8;
 }
 
 header{
-    background:#222;
-    color:white;
-    padding:15px;
-    text-align:center;
+background:#d63384;
+color:white;
+padding:20px;
+text-align:center;
 }
 
 nav{
-    background:#333;
-    padding:10px;
-    text-align:center;
+background:#222;
+padding:12px;
+text-align:center;
 }
 
 nav a{
-    color:white;
-    text-decoration:none;
-    margin:0 15px;
+color:white;
+text-decoration:none;
+margin:0 15px;
+font-weight:bold;
+}
+
+.hero{
+padding:60px 20px;
+text-align:center;
+background:#ffe6f2;
+}
+
+.hero h1{
+font-size:40px;
+color:#d63384;
+}
+
+.hero p{
+margin-top:10px;
+font-size:18px;
 }
 
 .products{
-    display:flex;
-    flex-wrap:wrap;
-    justify-content:center;
-    gap:20px;
-    padding:30px;
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+padding:40px 20px;
 }
 
 .card{
-    background:white;
-    width:250px;
-    border-radius:10px;
-    box-shadow:0 0 10px rgba(0,0,0,0.2);
-    overflow:hidden;
+background:white;
+width:260px;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 2px 10px rgba(0,0,0,0.2);
 }
 
 .card img{
-    width:100%;
-    height:200px;
-    object-fit:cover;
+width:100%;
+height:250px;
+object-fit:cover;
 }
 
 .card-content{
-    padding:15px;
+padding:15px;
+text-align:center;
 }
 
-.price{
-    color:green;
-    font-size:20px;
-    margin:10px 0;
+.card h3{
+margin-bottom:10px;
 }
 
-button{
-    background:#007bff;
-    color:white;
-    border:none;
-    padding:10px;
-    width:100%;
-    cursor:pointer;
-    border-radius:5px;
+.btn{
+background:#d63384;
+color:white;
+border:none;
+padding:10px 20px;
+cursor:pointer;
+border-radius:5px;
 }
 
-button:hover{
-    background:#0056b3;
+.measurement{
+background:white;
+margin:20px;
+padding:25px;
+border-radius:10px;
+}
+
+.measurement input,
+.measurement textarea{
+width:100%;
+padding:10px;
+margin:8px 0;
 }
 
 footer{
-    background:#222;
-    color:white;
-    text-align:center;
-    padding:15px;
-    margin-top:20px;
+background:#222;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:20px;
 }
 </style>
 </head>
@@ -95,62 +120,80 @@ footer{
 <body>
 
 <header>
-    <h1>My Online Store</h1>
+<h1>My Shop</h1>
+<p>Customized Ladies Fashion Collection</p>
 </header>
 
 <nav>
-    <a href="#">Home</a>
-    <a href="#">Products</a>
-    <a href="#">Cart</a>
-    <a href="#">Contact</a>
+<a href="#">Home</a>
+<a href="#">Products</a>
+<a href="#">Measurements</a>
+<a href="#">Contact</a>
 </nav>
+
+<section class="hero">
+<h1>Customized Ladies Wear</h1>
+<p>Palazzo, Salwar Kameez, Flair Suits & Frocks Tailored To Your Size</p>
+</section>
 
 <section class="products">
 
-    <div class="card">
-        <img src="https://via.placeholder.com/250x200" alt="Product">
-        <div class="card-content">
-            <h3>Smart Watch</h3>
-            <p>Premium smartwatch with fitness tracking.</p>
-            <div class="price">₹1,999</div>
-            <button onclick="addToCart()">Add to Cart</button>
-        </div>
-    </div>
+<div class="card">
+<img src="https://via.placeholder.com/260x250">
+<div class="card-content">
+<h3>Customized Palazzo</h3>
+<p>Made according to your measurements.</p>
+<button class="btn">Order Now</button>
+</div>
+</div>
 
-    <div class="card">
-        <img src="https://via.placeholder.com/250x200" alt="Product">
-        <div class="card-content">
-            <h3>Wireless Earbuds</h3>
-            <p>High-quality sound and long battery life.</p>
-            <div class="price">₹999</div>
-            <button onclick="addToCart()">Add to Cart</button>
-        </div>
-    </div>
+<div class="card">
+<img src="https://via.placeholder.com/260x250">
+<div class="card-content">
+<h3>Customized Salwar Kameez</h3>
+<p>Choose your design and fabric.</p>
+<button class="btn">Order Now</button>
+</div>
+</div>
 
-    <div class="card">
-        <img src="https://via.placeholder.com/250x200" alt="Product">
-        <div class="card-content">
-            <h3>Bluetooth Speaker</h3>
-            <p>Portable speaker with powerful bass.</p>
-            <div class="price">₹1,499</div>
-            <button onclick="addToCart()">Add to Cart</button>
-        </div>
-    </div>
+<div class="card">
+<img src="https://via.placeholder.com/260x250">
+<div class="card-content">
+<h3>Customized Flair Suit</h3>
+<p>Perfect fitting guaranteed.</p>
+<button class="btn">Order Now</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/260x250">
+<div class="card-content">
+<h3>Customized Frock</h3>
+<p>Stylish and comfortable designs.</p>
+<button class="btn">Order Now</button>
+</div>
+</div>
 
 </section>
 
+<section class="measurement">
+<h2>Send Your Measurements</h2>
+
+<input type="text" placeholder="Full Name">
+<input type="text" placeholder="Mobile Number">
+<input type="text" placeholder="Bust Size">
+<input type="text" placeholder="Waist Size">
+<input type="text" placeholder="Hip Size">
+<input type="text" placeholder="Height">
+
+<textarea rows="4" placeholder="Special Instructions"></textarea>
+
+<button class="btn">Submit Order Request</button>
+</section>
+
 <footer>
-    <p>&copy; 2026 My Online Store. All Rights Reserved.</p>
+<p>© 2026 My Shop | Customized Ladies Fashion</p>
 </footer>
-
-<script>
-let cart = 0;
-
-function addToCart(){
-    cart++;
-    alert("Product added to cart! Total Items: " + cart);
-}
-</script>
 
 </body>
 </html>
